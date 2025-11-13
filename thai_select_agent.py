@@ -105,8 +105,3 @@ class ThaiSelectAgent:
         )
         agent.print_response(query, markdown=True, stream=True)
         print("*" * 50)
-        
-    
-if __name__ == "__main__":
-    thai_agent = ThaiSelectAgent()
-    thai_agent.run("Can you suggest a recipe for Som Tum?")
