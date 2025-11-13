@@ -2,6 +2,9 @@ import sys
 
 from thai_select_agent import ThaiSelectAgent
 
+"""
+Interactive program to ask questions to the Thai Select Agent.
+"""
 class AskQuestions:
 
     def process_string(self, input_str):

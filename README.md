@@ -45,22 +45,6 @@ What uv sync does:
 
 After running uv sync, the project is fully set up, and they can run your main Python script!
 
-
-## Project Structure
-
-```
-agent_app/
-├── README.md
-├── src/
-│   └── agent/
-├── tests/
-└── requirements.txt
-```
-
-## Usage
-
-[Add usage instructions once implementation is complete]
-
 ## Contributing
 
 1. Fork the repository
@@ -69,6 +53,6 @@ agent_app/
 4. Push to branch
 5. Create Pull Request
 
-## License
-
-[Add chosen license]
+## Caveat
+- Sometimes the query failed, I dont know why. If this happens, keep trying. I'm still trying to understand the root cause.
+- I'm using Grog model without adding any credits
